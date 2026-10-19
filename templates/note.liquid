@@ -1,0 +1,11 @@
+{% comment %}
+  YouDoc Note 的 Liquid 内容模板，可用于后续接入 Cloudflare Pages Functions / Liquid 渲染。
+{% endcomment %}
+<article class="note-card" data-note-id="{{ note.id }}">
+  <header>
+    <span class="note-kicker">{{ note.category | default: '未分类' }}</span>
+    <h1>{{ note.title }}</h1>
+    <time datetime="{{ note.updated_at }}">{{ note.updated_at | date: '%Y-%m-%d %H:%M' }}</time>
+  </header>
+  <div class="note-body">{{ note.content }}</div>
+</article>
