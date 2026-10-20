@@ -46,7 +46,7 @@ function progressFor(date: string, nowMs: number) {
   const previous = new Date(target.getFullYear() - 1, target.getMonth(), target.getDate()).getTime();
   const total = target.getTime() - previous;
   const remaining = Math.max(0, target.getTime() - nowMs);
-  return Math.max(0, Math.min(100, (remaining / total) * 100));
+  return Math.max(0, Math.min(100, Number(((remaining / total) * 100).toFixed(2))));
 }
 
 function dateLabel(date: string) {
