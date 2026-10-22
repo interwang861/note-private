@@ -14,6 +14,10 @@ export type Anniversary = {
   user_id?: string;
   title: string;
   date: string;
+  calendar_type?: 'solar' | 'lunar';
+  lunar_year?: number | null;
+  lunar_month?: number | null;
+  lunar_day?: number | null;
   note?: string;
   remind_days: number;
   repeat_yearly: boolean;
